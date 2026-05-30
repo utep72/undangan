@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation Teti Tania & Utep Agus Hermawan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+    .atm-wrapper{
+    display:flex;
+    justify-content:center;
+    margin-top:24px;
+}
+
+.atm-card{
+    width:320px;
+    height:195px;
+    border-radius:16px;
+    padding:20px 22px;
+    color:white;
+    position:relative;
+    overflow:hidden;
+    font-family:'Courier New', monospace;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    box-shadow:
+        0 25px 55px rgba(0,0,0,0.5),
+        0 0 0 1px rgba(212,175,55,0.3) inset;
+}
+
+/* Garis dekorasi emas diagonal kiri */
+.atm-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background:
+        linear-gradient(135deg, rgba(212,175,55,0.18) 0%, transparent 40%),
+        repeating-linear-gradient(
+            -55deg,
+            transparent,
+            transparent 18px,
+            rgba(212,175,55,0.06) 18px,
+            rgba(212,175,55,0.06) 19px
+        );
+    pointer-events: none;
+}
+
+/* Lingkaran cahaya kanan */
+.atm-card::after {
+    content: "";
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212,175,55,0.12) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Garis emas atas */
+.atm-card .gold-line-top {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #d4af37, #f9e784, #d4af37, transparent);
+}
+
+.atm-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.bank-logo{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.bank-logo .logo-mandiri {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 900;
+    color: #f1c40f;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.bank-logo .logo-prioritas {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    font-weight: 400;
+    color: rgba(212,175,55,0.7);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.chip{
+    width: 38px;
+    height: 28px;
+    background: linear-gradient(135deg, #c8a415, #f9e784, #c8a415);
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    overflow: hidden;
+}
+
+.chip::before {
+    content: "";
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+    width: 60%; height: 60%;
+    border: 1px solid rgba(180,130,0,0.6);
+    border-radius: 2px;
+}
+
+.card-number{
+    font-size: 15px;
+    letter-spacing: 4px;
+    margin: 8px 0 6px;
+    color: rgba(255,255,255,0.92);
+    cursor: pointer;
+    user-select: all;
+    transition: color 0.2s;
+    position: relative;
+    z-index: 1;
+}
+
+.card-number:hover {
+    color: #f1c40f;
+}
+
+.card-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.card-name{
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.85);
+    font-family: Arial, sans-serif;
+}
+
+.card-label {
+    font-size: 8px;
+    color: rgba(212,175,55,0.6);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+    font-family: Arial, sans-serif;
+}
+
+/* Mastercard logo */
+.mastercard-logo {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    position: relative;
+}
+
+.mc-circle {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    opacity: 0.9;
+}
+
+.mc-red  { background: #eb001b; margin-right: -10px; }
+.mc-orange { background: #f79e1b; }
+
+.mc-world {
+    position: absolute;
+    bottom: -10px;
+    right: 0;
+    font-size: 6px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 1px;
+    font-family: Arial, sans-serif;
+}
+
+.copy-btn {
+    width: auto !important;
+    margin: 10px auto 0 !important;
+    padding: 8px 20px !important;
+    border-radius: 20px !important;
+    background: linear-gradient(45deg, #b8860b, #d4af37) !important;
+    color: #fff !important;
+    font-size: 12px !important;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s ease;
+    display: block;
+}
+
+.copy-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(212,175,55,0.5);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* BASE */
+body {
+    position: relative;
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+.flower {
+    position: fixed;
+    width: 30px;
+    opacity: 0.15;
+    animation: float 12s linear infinite;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh) rotate(0deg);
+    }
+    to {
+        transform: translateY(-120vh) rotate(360deg);
+    }
+}
+
+/* BACKGROUND EFFECT */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at top, rgba(173,216,255,0.25), transparent 60%),
+        radial-gradient(circle at bottom, rgba(26,110,181,0.08), transparent 70%);
+    z-index: -2;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, transparent 50%, rgba(0,0,0,0.04));
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* SECTION */
+section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    text-align: center;
+    scroll-snap-align: start;
+}
+
+/* ANIMATION */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px) scale(0.98);
+    transition: all 1s ease;
+    will-change: transform, opacity;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.78);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    max-width: 420px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 26px;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+    text-align: center;
+
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* PHOTO */
+.photo {
+    width: 150px;
+    height: 150px;
+    margin: auto;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HERO PHOTO */
+.hero-photo{
+    width: 100%;
+    max-width: 320px;
+    height: 420px;
+
+    object-fit: cover;
+
+    margin: 20px auto;
+    display: block;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.12),
+        0 5px 15px rgba(0,0,0,0.08);
+
+    border: 4px solid rgba(255,255,255,0.7);
+
+    transition: all 0.4s ease;
+}
+
+/* HOVER EFFECT */
+.hero-photo:hover{
+    transform: scale(1.02);
+    box-shadow:
+        0 20px 45px rgba(0,0,0,0.16),
+        0 8px 20px rgba(0,0,0,0.10);
+}
+
+/* MOBILE */
+@media (max-width:480px){
+
+    .hero-photo{
+        max-width: 100%;
+        height: 360px;
+        border-radius: 20px;
+    }
+
+}
+
+/* 💌 SWEET WORDS SECTION */
+.sweet-words .card {
+    max-width: 500px;
+}
+
+.sweet-words .message {
+    font-size: 14px;
+    color: #555;
+    font-style: italic;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.signature {
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif;
+    color: #1a6eb5;
+    font-size: 16px;
+}
+
+/* TYPOGRAPHY */
+h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #1a6eb5;
+    margin-top: 15px;
+}
+
+.ayat {
+    font-size: 13px;
+    color: #666;
+    font-style: italic;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+/* IG BUTTON */
+.ig a {
+    display: inline-block;
+    padding: 9px 16px;
+    background: linear-gradient(45deg,#1a6eb5,#5ba3d9);
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 12px;
+    transition: transform 0.2s ease;
+}
+
+.ig a:hover {
+    transform: scale(1.05);
+}
+
+/* COUNTDOWN */
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.box {
+    background: rgba(26,110,181,0.9);
+    color: white;
+    padding: 10px;
+    border-radius: 12px;
+    width: 70px;
+}
+
+.box span {
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 22px;
+    border: none;
+    background: linear-gradient(45deg,#1a6eb5,#0d4f8a);
+    color: white;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+/* MUSIC BUTTON */
+#musicBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+
+    background: #1a6eb5;
+    color: white;
+    font-size: 22px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+    transition: transform 0.2s ease;
+}
+
+#musicBtn:hover {
+    transform: scale(1.1);
+}
+
+/* 🌸 FALLING PETALS */
+#petal-canvas {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* 📤 SHARE BUTTON */
+.share-wrapper {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 14px;
+    flex-wrap: wrap;
+}
+
+.share-btn {
+    width: auto !important;
+    margin: 0 !important;
+    padding: 9px 18px !important;
+    border-radius: 20px !important;
+    font-size: 12px !important;
+    display: inline-flex !important;
+    align-items: center;
+    gap: 6px;
+}
+
+.share-btn.wa {
+    background: linear-gradient(45deg, #25D366, #128C7E) !important;
+}
+
+.share-btn.link {
+    background: linear-gradient(45deg, #1a6eb5, #0d4f8a) !important;
+}
+
+#share-msg {
+    font-size: 11px;
+    color: #1a6eb5;
+    margin-top: 6px;
+    display: none;
+}
+
+
+/* 💒 DRESS CODE */
+.dresscard {
+    background: linear-gradient(135deg, #e8f4ff, #f0f8ff);
+    border: 1px solid rgba(26,110,181,0.15);
+    border-radius: 16px;
+    padding: 16px;
+    margin: 12px 0;
+}
+
+.color-swatches {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.swatch {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    border: 2px solid rgba(255,255,255,0.8);
+    position: relative;
+}
+
+.swatch-label {
+    font-size: 9px;
+    color: #888;
+    text-align: center;
+    margin-top: 4px;
+    width: 36px;
+}
+
+.swatch-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 📖 LOVE STORY */
+.story-timeline {
+    position: relative;
+    padding: 10px 0;
+    margin: 15px 0;
+}
+
+.story-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.story-icon {
+    font-size: 20px;
+    min-width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #dbeeff, #b8d9f8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 8px rgba(26,110,181,0.15);
+    flex-shrink: 0;
+}
+
+.story-text h4 {
+    font-family: 'Playfair Display', serif;
+    color: #1a6eb5;
+    font-size: 14px;
+    margin: 0 0 3px;
+}
+
+.story-text p {
+    font-size: 12px;
+    color: #777;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* 🗺️ MAP EMBED */
+.map-embed {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 14px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border: 3px solid rgba(255,255,255,0.8);
+}
+
+.map-embed iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    display: block;
+}
+
+/* 📅 RUNDOWN */
+.rundown-list {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+    text-align: left;
+}
+
+.rundown-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    background: rgba(26,110,181,0.05);
+    font-size: 13px;
+    color: #555;
+}
+
+.rundown-list li .time {
+    font-weight: 600;
+    color: #1a6eb5;
+    min-width: 60px;
+    font-size: 12px;
+}
+
+.rundown-list li .icon {
+    font-size: 16px;
+    min-width: 24px;
+    text-align: center;
+}
+
+/* 💬 DOA TAMU */
+.doa-box {
+    background: rgba(26,110,181,0.04);
+    border: 1px dashed rgba(26,110,181,0.25);
+    border-radius: 14px;
+    padding: 14px;
+    margin: 14px 0;
+}
+
+.doa-input {
+    width: 100%;
+    min-height: 80px;
+    border: 1px solid rgba(26,110,181,0.2);
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    color: #555;
+    resize: none;
+    background: white;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.doa-input:focus {
+    border-color: #1a6eb5;
+}
+
+/* MONOGRAM */
+.monogram {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    color: #1a6eb5;
+    letter-spacing: 6px;
+    line-height: 1;
+    text-shadow: 0 2px 12px rgba(26,110,181,0.15);
+    margin: 10px 0;
+}
+
+.monogram span {
+    color: #5ba3d9;
+}
+
+/* SLIDESHOW */
+.slideshow {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+    margin: 10px 0;
+}
+
+.slideshow-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slideshow-track img {
+    min-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.slide-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(26,110,181,0.7);
+    color: white;
+    border: none;
+    width: 32px !important;
+    height: 32px;
+    border-radius: 50% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    cursor: pointer;
+    z-index: 2;
+    width: auto;
+}
+
+.slide-btn.prev { left: 8px; }
+.slide-btn.next { right: 8px; }
+
+.slide-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.slide-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgba(26,110,181,0.25);
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.slide-dot.active {
+    background: #1a6eb5;
+}
+
+/* DEADLINE RSVP */
+.deadline-badge {
+    display: inline-block;
+    background: linear-gradient(45deg, #1a6eb5, #0d4f8a);
+    color: white;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* PARKIR INFO */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.info-item {
+    background: rgba(26,110,181,0.06);
+    border-radius: 12px;
+    padding: 12px 10px;
+    text-align: center;
+}
+
+.info-item .info-icon { font-size: 22px; }
+.info-item .info-title {
+    font-size: 11px;
+    font-weight: 600;
+    color: #1a6eb5;
+    margin: 4px 0 2px;
+}
+.info-item .info-desc {
+    font-size: 10px;
+    color: #888;
+    line-height: 1.4;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .card {
+        padding: 22px;
+    }
+
+    .photo {
+        width: 130px;
+        height: 130px;
+    }
+}
+</style>
+</head>
+
+<body>
+<!-- 🌸 FALLING PETALS CANVAS -->
+<canvas id="petal-canvas"></canvas>
+
+<!-- 🌸 OPENING COVER -->
+<div id="cover" style="
+    position:fixed;
+    inset:0;
+    background:linear-gradient(135deg,#1a6eb5 0%,#3a85c0 50%,#5ba3d9 100%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:9999;
+    color:white;
+    text-align:center;
+    padding:20px;
+    overflow:hidden;
+">
+    <!-- Dekorasi lingkaran -->
+    <div style="position:absolute;top:-80px;left:-80px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,0.07);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,0.07);pointer-events:none;"></div>
+    <div style="position:absolute;top:40px;right:30px;width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,0.05);pointer-events:none;"></div>
+
+    <p style="font-size:28px;margin:0 0 6px;letter-spacing:4px;opacity:0.85;">✦ ✦ ✦</p>
+
+    <h1 style="font-family:'Playfair Display',serif;font-size:26px;margin:0 0 6px;letter-spacing:1px;">
+        Undangan Pernikahan
+    </h1>
+
+    <div style="width:60px;height:1px;background:rgba(255,255,255,0.5);margin:12px auto;"></div>
+
+    <p style="margin:0 0 4px;font-size:18px;font-family:'Playfair Display',serif;font-style:italic;">
+        Teti Tania
+    </p>
+    <p style="margin:0 0 4px;font-size:14px;opacity:0.8;">&</p>
+    <p style="margin:0 0 24px;font-size:18px;font-family:'Playfair Display',serif;font-style:italic;">
+        Utep Agus Hermawan
+    </p>
+
+    <div style="width:60px;height:1px;background:rgba(255,255,255,0.5);margin:0 auto 24px;"></div>
+
+    <button onclick="openInvitation()" style="
+        padding:12px 30px;
+        border:2px solid rgba(255,255,255,0.8);
+        border-radius:25px;
+        background:rgba(255,255,255,0.15);
+        color:white;
+        font-weight:bold;
+        font-size:14px;
+        cursor:pointer;
+        letter-spacing:1px;
+        backdrop-filter:blur(4px);
+        transition:all 0.3s ease;
+    " onmouseover="this.style.background='rgba(255,255,255,0.3)'" onmouseout="this.style.background='rgba(255,255,255,0.15)'">
+        💌 Buka Undangan
+    </button>
+
+</div>
+
+<!-- 🎵 HTML5 AUDIO -->
+<audio id="bgMusic" loop>
+    <source src="audio.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- 🎵 MUSIC BUTTON -->
+<div onclick="toggleMusic()" id="musicBtn">🎵</div>
+
+<!-- 💌 KATA KATA MANIS -->
+<section class="reveal sweet-words">
+
+    <div class="card">
+
+        <h2>Wedding of</h2>
+        <div class="signature">
+            — Utep & Teti —
+        </div>
+        <img src="Foto/depan.jpeg" class="hero-photo">
+        <p class="message" style="font-style:normal; font-size:16px; direction:rtl;">
+            السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
+        </p>
+        <p class="message">
+            Demi keberkahan dan rahmat Allah Subhanallahu Wa Ta'ala. Tanpa mengurangi rasa hormat. Kami mengundang Anda dan kerabat Anda untuk menghadiri acara pernikahan kami
+        </p>
+    </div>
+
+</section>
+
+<!-- 💍 LOVE STORY -->
+<section class="reveal">
+    <div class="card">
+        <div class="monogram">U <span>&</span> T</div>
+        <h2>Kisah Kami</h2>
+        <p class="ayat">Setiap pertemuan adalah kehendak-Nya yang terindah</p>
+
+        <div class="story-timeline">
+            <div class="story-item">
+                <div class="story-icon">👀</div>
+                <div class="story-text">
+                    <h4>Pertama Kali Bertemu</h4>
+                    <p>Takdir mempertemukan kami di satu tempat yang tak pernah kami duga. Sebuah awal yang sederhana namun penuh makna.</p>
+                </div>
+            </div>
+            <div class="story-item">
+                <div class="story-icon">💬</div>
+                <div class="story-text">
+                    <h4>Saling Mengenal</h4>
+                    <p>Dari obrolan ringan menjadi percakapan yang dalam. Kami menyadari betapa banyak kesamaan yang Allah titipkan di antara kami.</p>
+                </div>
+            </div>
+            <div class="story-item">
+                <div class="story-icon">❤️</div>
+                <div class="story-text">
+                    <h4>Rasa yang Tumbuh</h4>
+                    <p>Perasaan itu hadir perlahan, tulus dan penuh kehangatan. Bukan cinta yang tergesa, tapi cinta yang dirawat dengan sabar.</p>
+                </div>
+            </div>
+            <div class="story-item">
+                <div class="story-icon">💍</div>
+                <div class="story-text">
+                    <h4>Melangkah ke Jenjang Halal</h4>
+                    <p>Dengan izin Allah dan restu orang tua, kami memilih untuk menyempurnakan separuh dien. Alhamdulillah.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 💑 MEMPELAI -->
+<section class="reveal">
+    <div class="card">
+        <h2>MEMPELAI</h2>
+
+        <div style="
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+">
+            <!-- 👨 PRIA -->
+            <div style="flex:1; min-width:140px;">
+                <div class="photo">
+                    <img src="Foto/utep.jpeg">
+                </div>
+
+                <h2 style="font-size:22px;">Utep Agus Hermawan</h2>
+
+                <p style="font-size:12px;color:#666;">
+                    Putra dari
+                </p>
+
+                <div class="ayat">
+                    <strong>
+                        Bapak Memed <br>& Ibu Satariah
+                    </strong>
+                </div>
+                <div class="ig">
+                    <a href="https://instagram.com/anakracing_04">
+                        <img src="Foto/instagram.jpg" width="10"> anakracing_04
+                    </a>
+                </div>
+            </div>
+
+          <!-- ❤️ -->
+<div style="
+    font-size:30px;
+    color:#5ba3d9;
+    font-family:'Playfair Display', serif;
+">
+    &
+</div>
+
+            <!-- 👩 WANITA -->
+            <div style="flex:1; min-width:140px;">
+                <div class="photo">
+                    <img src="Foto/teti.jpeg">
+                </div>
+
+                <h2 style="font-size:22px;">Teti Tania</h2>
+
+                <p style="font-size:12px;color:#666;">
+                    Putri dari
+                </p>
+
+                <div class="ayat">
+                    <strong>
+                        Bapak Tanu <br>& Ibu Oneng
+                    </strong>
+                </div>
+
+                <div class="ig">
+                    <a href="https://instagram.com/tetitaniaaa">
+                         <img src="Foto/instagram.jpg" width="10">tetitaniaaa
+                    </a>
+                </div>
+            </div>
+
+            <p class="message">
+                "Cinta bukan tentang seberapa lama kita mengenal seseorang,
+                tetapi tentang siapa yang membuat kita ingin terus bertahan,
+                meski dunia tak selalu berpihak."
+            </p>
+
+            <p class="message">
+                "Hari ini kami memulai perjalanan baru,
+                semoga setiap langkah selalu diberkahi,
+                dan cinta ini tumbuh hingga akhir waktu."
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 💍 ACARA -->
+<section class="reveal">
+    <div class="card">
+
+        <div class="ayat">
+
+    <!-- QS. Ar-Rum: 21 -->
+    <p style="direction:rtl; text-align:center;">
+        وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا
+        لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ۚ
+        إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ
+    </p>
+
+    <p style="font-size:12px;">
+        "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri,
+        agar kamu merasa tenteram kepadanya dan dijadikan-Nya di antaramu rasa kasih dan sayang."
+    </p>
+
+    <strong>QS. Ar-Rum: 21</strong>
+
+    <hr style="margin:10px 0; border:0; border-top:1px solid #ddd;">
+
+    <!-- QS. An-Nur: 32 (tentang menikah) -->
+    <p style="direction:rtl; text-align:center;">
+        وَأَنْكِحُوا الْأَيَامَىٰ مِنْكُمْ وَالصَّالِحِينَ مِنْ عِبَادِكُمْ وَإِمَائِكُمْ ۚ
+        إِنْ يَكُونُوا فُقَرَاءَ يُغْنِهِمُ اللَّهُ مِنْ فَضْلِهِ ۗ
+        وَاللَّهُ وَاسِعٌ عَلِيمٌ
+    </p>
+
+    <p style="font-size:12px;">
+        "Dan nikahkanlah orang-orang yang masih sendiri di antara kamu, dan orang-orang yang layak (menikah)
+        dari hamba-hamba sahayamu yang laki-laki dan perempuan.
+        Jika mereka miskin, Allah akan memberi kemampuan kepada mereka dengan karunia-Nya."
+    </p>
+
+    <strong>QS. An-Nur: 32</strong>
+
+</div>
+
+        <h3>AKAD NIKAH</h3>
+        <p>Senin, 15 Juni 2026 • 08:00 WIB</p>
+
+        <div class="countdown">
+            <div class="box"><span id="d">0</span>Hari</div>
+            <div class="box"><span id="h">0</span>Jam</div>
+            <div class="box"><span id="m">0</span>Menit</div>
+            <div class="box"><span id="s">0</span>Detik</div>
+        </div>
+
+        <button onclick="openMaps()">📍 Lokasi</button>
+        <button onclick="saveDate()">📅 Calendar</button>
+        <button onclick="rsvp()">💬 RSVP</button>
+
+        <!-- RUNDOWN -->
+        <h3>Susunan Acara</h3>
+        <ul class="rundown-list">
+            <li><span class="icon">🕗</span><span class="time">08:00</span> Akad Nikah</li>
+            <li><span class="icon">🕙</span><span class="time">09:00</span> Resepsi & Penerimaan Tamu</li>
+            <li><span class="icon">🎶</span><span class="time">11:00</span> Hiburan & Sesi Foto</li>
+            <li><span class="icon">🍽️</span><span class="time">12:00</span> Makan Siang Bersama</li>
+            <li><span class="icon">🌙</span><span class="time">14:00</span> Selesai</li>
+        </ul>
+
+</section>
+
+<!-- 📸 GALLERY -->
+<section class="reveal" style="padding:40px 0;">
+    <div style="width:100%;max-width:500px;margin:0 auto;text-align:center;padding:0 20px;">
+        <h3 style="font-family:'Playfair Display',serif;color:#1a6eb5;margin-bottom:16px;">📸 Gallery</h3>
+
+        <!-- SLIDESHOW BESAR -->
+        <div style="position:relative;width:100%;max-width:320px;margin:0 auto;border-radius:24px;overflow:hidden;box-shadow:0 15px 35px rgba(0,0,0,0.12),0 5px 15px rgba(0,0,0,0.08);border:4px solid rgba(255,255,255,0.7);">
+            <div id="galleryTrack" style="display:flex;transition:transform 0.5s ease;">
+                <img src="Foto/bersama2.jpeg" alt="Foto bersama" style="min-width:100%;height:420px;object-fit:cover;">
+                <img src="Foto/bersama1.jpeg" alt="Foto bersama" style="min-width:100%;height:420px;object-fit:cover;">
+                <img src="Foto/depan.jpeg" alt="Foto depan" style="min-width:100%;height:420px;object-fit:cover;">
+            </div>
+
+            <!-- Tombol prev/next -->
+            <button onclick="galMove(-1)" style="
+                position:absolute;top:50%;left:12px;transform:translateY(-50%);
+                width:40px;height:40px;border-radius:50%;border:none;
+                background:rgba(255,255,255,0.85);color:#1a6eb5;
+                font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+                box-shadow:0 4px 12px rgba(0,0,0,0.15);margin:0;padding:0;
+            ">‹</button>
+            <button onclick="galMove(1)" style="
+                position:absolute;top:50%;right:12px;transform:translateY(-50%);
+                width:40px;height:40px;border-radius:50%;border:none;
+                background:rgba(255,255,255,0.85);color:#1a6eb5;
+                font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;
+                box-shadow:0 4px 12px rgba(0,0,0,0.15);margin:0;padding:0;
+            ">›</button>
+
+            <!-- Counter -->
+            <div id="galCounter" style="
+                position:absolute;bottom:14px;right:16px;
+                background:rgba(0,0,0,0.45);color:white;
+                font-size:12px;padding:4px 10px;border-radius:20px;
+                font-family:'Poppins',sans-serif;letter-spacing:1px;
+            ">1 / 3</div>
+        </div>
+
+        <!-- Dots -->
+        <div style="display:flex;justify-content:center;gap:8px;margin-top:14px;">
+            <div class="gal-dot active" onclick="galTo(0)" style="width:8px;height:8px;border-radius:50%;background:#1a6eb5;cursor:pointer;transition:0.3s;"></div>
+            <div class="gal-dot" onclick="galTo(1)" style="width:8px;height:8px;border-radius:50%;background:rgba(26,110,181,0.25);cursor:pointer;transition:0.3s;"></div>
+            <div class="gal-dot" onclick="galTo(2)" style="width:8px;height:8px;border-radius:50%;background:rgba(26,110,181,0.25);cursor:pointer;transition:0.3s;"></div>
+        </div>
+    </div>
+</section>
+
+<!-- 💌 PENUTUP -->
+<section class="reveal">
+    <div class="card">
+
+        <h2>💌 Penutup</h2>
+
+        <p style="font-size:13px; color:#555; line-height:1.8;">
+            Merupakan suatu kehormatan dan kebahagiaan yang luar biasa bagi kami sekeluarga
+            apabila Bapak/Ibu/Saudara/i berkenan hadir memberikan doa dan restu.
+            Kehadiran Anda adalah hadiah terindah yang tidak ternilai bagi kami.
+        </p>
+
+        <p style="font-size:13px; color:#555; line-height:1.8; margin-top:10px;">
+            <em>"Tanpa kalian, hari bahagia ini terasa kurang sempurna.
+            Terima kasih telah menjadi bagian dari perjalanan hidup kami."</em>
+        </p>
+
+        <!-- DEADLINE RSVP -->
+        <div style="margin:14px 0; padding:14px; background:rgba(26,110,181,0.06); border-radius:14px;">
+            <p style="font-size:12px;color:#1a6eb5;font-weight:600;margin:0 0 6px;">📋 Konfirmasi Kehadiran</p>
+            <p style="font-size:11px;color:#777;margin:0 0 8px;">Mohon konfirmasi kehadiran Anda sebelum</p>
+            <div class="deadline-badge">📅 15 Juni 2026</div>
+            <br>
+            <button onclick="rsvp()" style="margin-top:10px;">💬 Konfirmasi via WhatsApp</button>
+        </div>
+
+        <!-- DOA TAMU -->
+        <div class="doa-box">
+            <p style="font-size:12px;color:#1a6eb5;font-weight:600;margin:0 0 8px;">🤲 Kirim Doa & Ucapan</p>
+            <textarea class="doa-input" id="doaInput" placeholder="Tuliskan doa dan ucapan terbaik Anda untuk Teti & Utep..."></textarea>
+            <button onclick="kirimDoa()" style="margin-top:8px;font-size:12px;">💌 Kirim via WhatsApp</button>
+        </div>
+
+        <p style="font-size:13px; color:#555; line-height:1.8; margin-top:10px;">
+            Doa dan dukungan Anda adalah hadiah yang sangat berarti bagi kami.
+            Dan jika memberi adalah ungkapan kasih sayang,
+            Anda dapat memberikan hadiah tanpa uang tunai.
+        </p>
+
+        <div class="atm-wrapper">
+            <div class="atm-card">
+                <div class="gold-line-top"></div>
+                <div class="atm-top-row">
+                    <div class="bank-logo">
+                        <div class="logo-mandiri">mandiri</div>
+                    </div>
+                    <div class="chip"></div>
+                </div>
+                <div class="card-label">Nomor Rekening</div>
+                <div class="card-number" id="norek" onclick="copyNorek()" title="Klik untuk copy">
+                    1770 0169 0259 2
+                </div>
+                <div class="card-bottom-row">
+                    <div>
+                        <div class="card-label">Atas Nama</div>
+                        <div class="card-name">UTEP AGUS HERMAWAN</div>
+                    </div>
+                    <div class="mastercard-logo">
+                        <div class="mc-circle mc-red"></div>
+                        <div class="mc-circle mc-orange"></div>
+                        <div class="mc-world">WORLD</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="copy-btn" onclick="copyNorek()">📋 Salin Nomor Rekening</button>
+        <p id="copy-msg" style="font-size:11px;color:#1a6eb5;margin-top:6px;display:none;">✅ Nomor rekening tersalin!</p>
+
+        <p style="font-size:12px;color:#777;">
+            Tanpa mengurangi rasa hormat, bagi yang ingin memberikan tanda kasih
+        </p>
+
+        <div class="signature" style="margin-top:20px;">
+            — Teti & Utep —
+        </div>
+
+        <!-- 📤 SHARE -->
+        <div class="share-wrapper">
+            <button class="share-btn wa" onclick="shareWA()">💬 Bagikan via WA</button>
+            <button class="share-btn link" onclick="copyLink()">🔗 Salin Link</button>
+        </div>
+        <p id="share-msg">✅ Link undangan tersalin!</p>
+
+    </div>
+</section>
+
+<!-- 🎵 NO EXTERNAL SCRIPT NEEDED -->
+
+<script>
+let isPlaying = false;
+const bgMusic = document.getElementById("bgMusic");
+bgMusic.volume = 0;
+
+/* FADE IN MUSIK */
+function fadeInMusic(){
+    bgMusic.play().then(()=>{
+        isPlaying = true;
+        document.getElementById("musicBtn").innerHTML = "⏸";
+        let vol = 0;
+        const fade = setInterval(()=>{
+            vol += 0.05;
+            if(vol >= 1){ vol = 1; clearInterval(fade); }
+            bgMusic.volume = vol;
+        }, 150);
+    }).catch(()=>{});
+}
+
+/* MUSIC TOGGLE */
+function toggleMusic() {
+    if (!isPlaying) {
+        bgMusic.play().then(()=>{
+            isPlaying = true;
+            document.getElementById("musicBtn").innerHTML = "⏸";
+            let vol = bgMusic.volume;
+            const fade = setInterval(()=>{
+                vol += 0.08;
+                if(vol >= 1){ vol = 1; clearInterval(fade); }
+                bgMusic.volume = vol;
+            }, 100);
+        });
+    } else {
+        // Fade out lalu pause
+        let vol = bgMusic.volume;
+        const fade = setInterval(()=>{
+            vol -= 0.08;
+            if(vol <= 0){
+                vol = 0;
+                clearInterval(fade);
+                bgMusic.pause();
+                bgMusic.volume = 0;
+                document.getElementById("musicBtn").innerHTML = "🎵";
+                isPlaying = false;
+            }
+            bgMusic.volume = vol;
+        }, 100);
+    }
+}
+
+/* SHARE */
+function shareWA(){
+    const url = encodeURIComponent(window.location.href);
+    const text = "Assalamualaikum, kami mengundang Anda ke pernikahan Teti & Utep 💍%0A";
+    window.open("https://wa.me/?text=" + text + url);
+}
+
+function copyLink(){
+    const url = window.location.href;
+    navigator.clipboard.writeText(url).then(()=>{
+        showShareMsg();
+    }).catch(()=>{
+        const el = document.createElement("textarea");
+        el.value = url;
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand("copy");
+        document.body.removeChild(el);
+        showShareMsg();
+    });
+}
+
+function showShareMsg(){
+    const msg = document.getElementById("share-msg");
+    msg.style.display = "block";
+    setTimeout(()=>{ msg.style.display = "none"; }, 2500);
+}
+
+/* 🌸 FALLING PETALS */
+(function(){
+    const canvas = document.getElementById('petal-canvas');
+    const ctx = canvas.getContext('2d');
+
+    function resize(){
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    // Petal shapes: array of petal color options
+    const colors = [
+        'rgba(100,181,246,0.85)',  // light pink
+        'rgba(30,136,229,0.75)',  // deep pink
+        'rgba(179,229,252,0.9)',   // soft pink
+        'rgba(66,165,245,0.8)',   // rose
+        'rgba(227,242,253,0.9)',   // blush
+        'rgba(25,118,210,0.7)',   // mauve
+    ];
+
+    class Petal {
+        constructor(){
+            this.reset(true);
+        }
+        reset(init){
+            this.x = Math.random() * canvas.width;
+            this.y = init ? Math.random() * canvas.height * -1 : -30;
+            this.size = Math.random() * 10 + 6;
+            this.speedY = Math.random() * 1.5 + 0.8;
+            this.speedX = Math.random() * 1.2 - 0.6;
+            this.rotation = Math.random() * Math.PI * 2;
+            this.rotSpeed = (Math.random() - 0.5) * 0.06;
+            this.sway = Math.random() * 0.8 + 0.3;
+            this.swaySpeed = Math.random() * 0.02 + 0.01;
+            this.swayOffset = Math.random() * Math.PI * 2;
+            this.opacity = Math.random() * 0.5 + 0.5;
+            this.color = colors[Math.floor(Math.random() * colors.length)];
+        }
+        update(t){
+            this.y += this.speedY;
+            this.x += this.speedX + Math.sin(t * this.swaySpeed + this.swayOffset) * this.sway;
+            this.rotation += this.rotSpeed;
+            if(this.y > canvas.height + 30) this.reset(false);
+        }
+        draw(){
+            ctx.save();
+            ctx.translate(this.x, this.y);
+            ctx.rotate(this.rotation);
+            ctx.globalAlpha = this.opacity;
+            ctx.fillStyle = this.color;
+
+            // Draw petal shape
+            ctx.beginPath();
+            ctx.ellipse(0, 0, this.size * 0.5, this.size, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Inner highlight
+            ctx.fillStyle = 'rgba(255,255,255,0.3)';
+            ctx.beginPath();
+            ctx.ellipse(-this.size * 0.1, -this.size * 0.2, this.size * 0.15, this.size * 0.4, -0.3, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.restore();
+        }
+    }
+
+    // Create petals
+    const petals = Array.from({length: 35}, () => new Petal());
+
+    let t = 0;
+    function animate(){
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        t += 0.016;
+        petals.forEach(p => { p.update(t); p.draw(); });
+        requestAnimationFrame(animate);
+    }
+    animate();
+})();
+
+/* REVEAL */
+function revealOnScroll(){
+    document.querySelectorAll(".reveal").forEach(el=>{
+        if(el.getBoundingClientRect().top < window.innerHeight - 100){
+            el.classList.add("active");
+        }
+    });
+}
+window.addEventListener("scroll", revealOnScroll);
+window.addEventListener("load", revealOnScroll);
+
+/* COUNTDOWN */
+const target = new Date("2026-06-15T09:00:00+07:00").getTime();
+
+setInterval(()=>{
+    let diff = target - Date.now();
+    if(diff < 0) diff = 0;
+
+    document.getElementById("d").innerText = Math.floor(diff/(1000*60*60*24));
+    document.getElementById("h").innerText = Math.floor((diff/(1000*60*60))%24);
+    document.getElementById("m").innerText = Math.floor((diff/(1000*60))%60);
+    document.getElementById("s").innerText = Math.floor((diff/1000)%60);
+},1000);
+
+/* COPY NOREK */
+function copyNorek(){
+    const norek = "17700169025927";
+    navigator.clipboard.writeText(norek).then(()=>{
+        const msg = document.getElementById("copy-msg");
+        msg.style.display = "block";
+        setTimeout(()=>{ msg.style.display = "none"; }, 2500);
+    }).catch(()=>{
+        // fallback
+        const el = document.createElement("textarea");
+        el.value = norek;
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand("copy");
+        document.body.removeChild(el);
+        const msg = document.getElementById("copy-msg");
+        msg.style.display = "block";
+        setTimeout(()=>{ msg.style.display = "none"; }, 2500);
+    });
+}
+
+/* GALLERY */
+let galIndex = 0;
+const galTotal = 3;
+function galMove(dir){
+    galIndex = (galIndex + dir + galTotal) % galTotal;
+    galTo(galIndex);
+}
+function galTo(idx){
+    galIndex = idx;
+    document.getElementById('galleryTrack').style.transform = 'translateX(-' + (idx * 100) + '%)';
+    document.getElementById('galCounter').innerText = (idx+1) + ' / ' + galTotal;
+    document.querySelectorAll('.gal-dot').forEach((d,i)=>{
+        d.style.background = i === idx ? '#1a6eb5' : 'rgba(26,110,181,0.25)';
+    });
+}
+setInterval(()=>{ galMove(1); }, 3500);
+
+/* KIRIM DOA */
+function kirimDoa(){
+    const doa = document.getElementById('doaInput').value.trim();
+    if(!doa){ alert('Mohon tulis doa atau ucapan terlebih dahulu.'); return; }
+    const text = encodeURIComponent("Doa & Ucapan untuk Teti & Utep:\n\n" + doa + "\n\n- Dikirim via Undangan Digital");
+    window.open("https://wa.me/6282164515132?text=" + text);
+}
+
+/* ACTION */
+function openMaps(){
+    window.open("https://maps.app.goo.gl/vss4SuiSJNbfa7wq6");
+}
+
+function saveDate(){
+    window.open("https://www.google.com/calendar/render?action=TEMPLATE&text=Wedding+Teti+%26+Utep&dates=20260615T020000Z/20260615T050000Z");
+}
+
+function rsvp(){
+    window.open("https://wa.me/6282164515132?text=" + encodeURIComponent("Halo, saya akan hadir di pernikahan Teti & Utep"));
+}
+
+function openInvitation(){
+    document.getElementById("cover").style.opacity = "0";
+    document.getElementById("cover").style.pointerEvents = "none";
+
+    setTimeout(()=>{
+        document.getElementById("cover").style.display = "none";
+    },500);
+
+    // Auto play musik dengan fade in saat undangan dibuka
+    fadeInMusic();
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
